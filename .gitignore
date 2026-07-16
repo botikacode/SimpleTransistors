@@ -3,6 +3,9 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
+# Machine-specific paths - see LocalPaths.props.example
+Source/LocalPaths.props
+
 # User-specific files
 *.rsuser
 *.suo

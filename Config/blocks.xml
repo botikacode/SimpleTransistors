@@ -1,0 +1,68 @@
+﻿<configs>
+	<append xpath="/blocks">
+		<block name="transistorOr">
+			<property name="CreativeMode" value="Player" />
+			<property name="CustomIcon" value="switch" />
+			<property name="Class" value="SimpleTransistors.BlockTransistorOr, SimpleTransistors" />
+			<property name="TriggerType" value="Switch" />
+			<property name="RequiredPower" value="1" />
+			<property name="UnlockedBy" value="craftingElectrician" />
+			<property name="DisplayType" value="blockElectrical" />
+			<property name="Material" value="Mmetal_weak" />
+			<property name="Shape" value="ModelEntity" />
+			<property name="Model" value="@:Entities/Electrical/power_switchPrefab.prefab" />
+			<property name="CustomIconTint" value="FFEA00" />
+			<property name="ImposterDontBlock" value="true" />
+			<property name="WaterFlow" value="permitted" />
+			<property name="HandleFace" value="South" />
+			<property name="Collide" value="movement,melee,bullet,arrow,rocket" />
+			<property name="StabilitySupport" value="false" />
+			<property name="EconomicValue" value="50" />
+			<property name="SoundPickup" value="switch_grab" />
+			<property name="SoundPlace" value="switch_place" />
+			<property name="TakeDelay" value="5" />
+			<property class="RepairItems">
+				<property name="resourceForgedIron" value="2" />
+			</property>
+			<drop event="Destroy" name="resourceScrapIron" count="5" />
+			<drop event="Fall" name="scrapMetalPile" count="1" prob="0.75" stick_chance="1" />
+			<property name="SortOrder1" value="B155" />
+			<property name="SortOrder2" value="0008" />
+			<property name="Group" value="Science,TCScience" />
+			<property name="Tags" value="electricianSkill,scrap100" />
+			<property name="FilterTags" value="MC_playerBlocks,SC_electrical" />
+		</block>
+		<block name="transistorNor">
+			<property name="CreativeMode" value="Player" />
+			<property name="CustomIcon" value="switch" />
+			<property name="Class" value="SimpleTransistors.BlockTransistorNor, SimpleTransistors" />
+			<property name="TriggerType" value="Switch" />
+			<property name="RequiredPower" value="1" />
+			<property name="UnlockedBy" value="craftingElectrician" />
+			<property name="DisplayType" value="blockElectrical" />
+			<property name="Material" value="Mmetal_weak" />
+			<property name="Shape" value="ModelEntity" />
+			<property name="Model" value="@:Entities/Electrical/power_switchPrefab.prefab" />
+			<property name="CustomIconTint" value="1100FF" />
+			<property name="ImposterDontBlock" value="true" />
+			<property name="WaterFlow" value="permitted" />
+			<property name="HandleFace" value="South" />
+			<property name="Collide" value="movement,melee,bullet,arrow,rocket" />
+			<property name="StabilitySupport" value="false" />
+			<property name="EconomicValue" value="50" />
+			<property name="SoundPickup" value="switch_grab" />
+			<property name="SoundPlace" value="switch_place" />
+			<property name="TakeDelay" value="5" />
+			<property class="RepairItems">
+				<property name="resourceForgedIron" value="2" />
+			</property>
+			<drop event="Destroy" name="resourceScrapIron" count="5" />
+			<drop event="Fall" name="scrapMetalPile" count="1" prob="0.75" stick_chance="1" />
+			<property name="SortOrder1" value="B155" />
+			<property name="SortOrder2" value="0009" />
+			<property name="Group" value="Science,TCScience" />
+			<property name="Tags" value="electricianSkill,scrap100" />
+			<property name="FilterTags" value="MC_playerBlocks,SC_electrical" />
+		</block>
+	</append>
+</configs>

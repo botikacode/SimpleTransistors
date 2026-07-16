@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+	<Name value="SimpleTransistors" />
+	<DisplayName value="Simple Transistors" />
+	<Version value="0.1.0" />
+	<Description value="Adds Transistor blocks: switches activated by conditional power sources, in addition to their normal power source." />
+	<Author value="botikacode" />
+</xml>

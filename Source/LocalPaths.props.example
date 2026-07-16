@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <!-- Copy this file to LocalPaths.props (same folder) and adjust the
+         paths below to match your own 7 Days to Die installation.
+         LocalPaths.props itself is gitignored - it's machine-specific. -->
+    <GameManagedDir>C:\Path\To\7 Days To Die\7DaysToDie_Data\Managed</GameManagedDir>
+    <GameModsDir>C:\Path\To\7 Days To Die\Mods</GameModsDir>
+  </PropertyGroup>
+</Project>
