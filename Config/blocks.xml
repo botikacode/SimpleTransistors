@@ -6,7 +6,6 @@
 			<property name="Class" value="SimpleTransistors.BlockTransistorOr, SimpleTransistors" />
 			<property name="TriggerType" value="Switch" />
 			<property name="RequiredPower" value="1" />
-			<property name="UnlockedBy" value="craftingElectrician" />
 			<property name="DisplayType" value="blockElectrical" />
 			<property name="Material" value="Mmetal_weak" />
 			<property name="Shape" value="ModelEntity" />
@@ -38,7 +37,6 @@
 			<property name="Class" value="SimpleTransistors.BlockTransistorNor, SimpleTransistors" />
 			<property name="TriggerType" value="Switch" />
 			<property name="RequiredPower" value="1" />
-			<property name="UnlockedBy" value="craftingElectrician" />
 			<property name="DisplayType" value="blockElectrical" />
 			<property name="Material" value="Mmetal_weak" />
 			<property name="Shape" value="ModelEntity" />
@@ -70,7 +68,6 @@
 			<property name="Class" value="SimpleTransistors.BlockTransistorXor, SimpleTransistors" />
 			<property name="TriggerType" value="Switch" />
 			<property name="RequiredPower" value="1" />
-			<property name="UnlockedBy" value="craftingElectrician" />
 			<property name="DisplayType" value="blockElectrical" />
 			<property name="Material" value="Mmetal_weak" />
 			<property name="Shape" value="ModelEntity" />
