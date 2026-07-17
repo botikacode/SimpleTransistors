@@ -48,10 +48,11 @@ namespace SimpleTransistors
             replacement.wiresDirty = source.wiresDirty;
             replacement.CenteredPitch = source.CenteredPitch;
             replacement.CenteredYaw = source.CenteredYaw;
-
             if (_eStreamMode == TileEntity.StreamModeRead.FromServer)
             {
-                replacement.SetHasConditionalSourcesCached(_br.ReadBoolean());
+                Vector3i posA = StreamUtils.ReadVector3i(_br);
+                Vector3i posB = StreamUtils.ReadVector3i(_br);
+                replacement.SetCachedConditionalSourcePositions(posA, posB);
             }
 
             __result = replacement;

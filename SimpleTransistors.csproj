@@ -52,10 +52,10 @@
     <Reference Include="System.Data" />
     <Reference Include="System.Net.Http" />
     <Reference Include="System.Xml" />
-	  <Reference Include="UnityEngine.CoreModule">
-		  <HintPath>$(GameManagedDir)\UnityEngine.CoreModule.dll</HintPath>
-		  <Private>false</Private>
-	  </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Blocks\BlockTransistorBase.cs" />
@@ -65,6 +65,7 @@
     <Compile Include="Patches\PowerManagerPatches.cs" />
     <Compile Include="Patches\TileEntityPatches.cs" />
     <Compile Include="Patches\WireToolPatches.cs" />
+    <Compile Include="Patches\WireVisualPatches.cs" />
     <Compile Include="PowerItems\TransistorBase.cs" />
     <Compile Include="PowerItems\TransistorNor.cs" />
     <Compile Include="PowerItems\TransistorOr.cs" />

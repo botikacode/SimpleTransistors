@@ -5,8 +5,8 @@
         private const string CmdTake = "take";
         private const int RemoveConditionFlag = 8;
 
-        // TODO: this mod's own Localization.csv entries aren't resolving yet
-        // (root cause not found) - reusing a vanilla key as a stopgap.
+        // TODO: this mod's own Localization.csv entries aren't resolving yet,
+        // reusing a vanilla key as a stopgap.
         private const string CmdRemoveCondition = "remove";
 
         protected BlockTransistorBase()
@@ -14,7 +14,6 @@
             this.HasTileEntity = true;
         }
 
-        // Subclasses return their own TileEntityTransistorOr/Nor instance.
         public abstract override TileEntityPowered CreateTileEntity(Chunk chunk);
 
         public override void OnBlockAdded(WorldBase _world, Chunk _chunk, Vector3i _blockPos, BlockValue _blockValue, PlatformUserIdentifierAbs _addedByPlayer)
@@ -104,6 +103,11 @@
             if (transistor != null && transistor.HasConditionalSources)
             {
                 transistor.RemoveAllConditionalSources();
+                if (tileEntity != null)
+                {
+                    tileEntity.SetModified();
+                    tileEntity.DrawWires();
+                }
             }
 
             BlockValue clearedValue = _newBlockValue;

@@ -11,7 +11,6 @@ namespace SimpleTransistors
             {
                 return true;
             }
-
             TransistorBase transistor = __instance.GetPowerItem() as TransistorBase;
             if (transistor == null)
             {
@@ -27,6 +26,8 @@ namespace SimpleTransistors
                 return false;
             }
             transistor.AddConditionalSource(newParentTE.GetPowerItem());
+            __instance.SetModified();
+            __instance.DrawWires();
             return false;
         }
     }
@@ -40,29 +41,26 @@ namespace SimpleTransistors
             {
                 return true;
             }
-
             TileEntityPowered childTE = __instance.GetPoweredTileEntity(_world, __instance.tileEntityPosition);
             TransistorBase transistor = childTE != null ? childTE.GetPowerItem() as TransistorBase : null;
             if (transistor == null || transistor.Parent == null)
             {
                 return true;
             }
-
             TileEntityPowered parentTE = __instance.GetPoweredTileEntity(_world, __instance.wireChildren[0]);
             PowerItem parentPowerItem = parentTE != null ? parentTE.GetPowerItem() : null;
             if (parentPowerItem == null || !transistor.CanAddConditionalSource)
             {
                 return false;
             }
-
             transistor.AddConditionalSource(parentPowerItem);
-
             if (childTE != null)
             {
                 childTE.CreateWireDataFromPowerItem();
                 childTE.SendWireData();
+                childTE.SetModified();
+                childTE.DrawWires();
             }
-
             return false;
         }
     }
