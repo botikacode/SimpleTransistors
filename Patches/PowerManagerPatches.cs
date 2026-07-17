@@ -13,6 +13,7 @@ namespace SimpleTransistors
         {
             { "transistorOr", () => new TransistorOr() },
             { "transistorNor", () => new TransistorNor() },
+            { "transistorXor", () => new TransistorXor() },
         };
 
         private static Dictionary<int, System.Func<TransistorBase>> factoryByBlockId;
