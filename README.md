@@ -8,10 +8,9 @@ Wire a Transistor like a normal switch first — that's its primary power source
 
 Three variants, differing only in how the two conditional sources combine:
 
-| Variant | Behavior |
-| Transistor (OR) | Active if either conditional source is energized |
-| Transistor (NOR) | Active by default; deactivates if either conditional source is energized |
-| Transistor (XOR) | Active if the two conditional sources disagree — classic "switch on each side of a door" wiring |
+Transistor (OR)  - Active if either conditional source is energized 
+Transistor (NOR) - Active by default; deactivates if either conditional source is energized 
+Transistor (XOR) - Active if the two conditional sources disagree — classic "switch on each side of a door" wiring 
 
 Conditional wires are drawn in-world in red, distinct from the vanilla power-wire color. Each Transistor shows a radial menu option to disconnect its conditional input(s) when the area is land-claimed.
 
