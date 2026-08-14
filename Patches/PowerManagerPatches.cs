@@ -10,11 +10,13 @@ namespace SimpleTransistors
         // creates a fresh instance of the matching TransistorBase subclass.
         private static readonly Dictionary<string, System.Func<TransistorBase>> VariantFactories =
             new Dictionary<string, System.Func<TransistorBase>>
-        {
-            { "transistorOr", () => new TransistorOr() },
-            { "transistorNor", () => new TransistorNor() },
-            { "transistorXor", () => new TransistorXor() },
-        };
+            {
+                { "transistorOr", () => new TransistorOr() },
+                { "transistorNor", () => new TransistorNor() },
+                { "transistorXor", () => new TransistorXor() },
+                { "transistorAnd", () => new TransistorAnd() },
+                { "transistorNand", () => new TransistorNand() },
+            };
 
         private static Dictionary<int, System.Func<TransistorBase>> factoryByBlockId;
 
