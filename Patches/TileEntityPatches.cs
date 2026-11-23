@@ -19,7 +19,7 @@ namespace SimpleTransistors
             { typeof(BlockTransistorNand), chunk => new TileEntityTransistorNand(chunk) },
         };
 
-        static void Postfix(ref TileEntity __result, PooledBinaryReader _br, TileEntity.StreamModeRead _eStreamMode, TileEntityType _type, Chunk _chunk)
+        static void Postfix(ref TileEntity __result, PooledBinaryReader _br, StreamModeRead _eStreamMode, TileEntityType _type, Chunk _chunk)
         {
             if (_type != TileEntityType.Trigger)
             {
@@ -51,7 +51,7 @@ namespace SimpleTransistors
             replacement.wiresDirty = source.wiresDirty;
             replacement.CenteredPitch = source.CenteredPitch;
             replacement.CenteredYaw = source.CenteredYaw;
-            if (_eStreamMode == TileEntity.StreamModeRead.FromServer)
+            if (_eStreamMode == StreamModeRead.FromServer)
             {
                 Vector3i posA = StreamUtils.ReadVector3i(_br);
                 Vector3i posB = StreamUtils.ReadVector3i(_br);

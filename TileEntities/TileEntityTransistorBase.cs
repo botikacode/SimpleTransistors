@@ -40,10 +40,10 @@ namespace SimpleTransistors
             get { return this.cachedConditionalSourceBPos; }
         }
 
-        public override void write(PooledBinaryWriter _bw, TileEntity.StreamModeWrite _eStreamMode)
+        public override void write(PooledBinaryWriter _bw, StreamModeWrite _eStreamMode)
         {
             base.write(_bw, _eStreamMode);
-            if (_eStreamMode == TileEntity.StreamModeWrite.ToClient)
+            if (_eStreamMode == StreamModeWrite.ToClient)
             {
                 TransistorBase transistor = this.GetPowerItem() as TransistorBase;
                 Vector3i posA = (transistor != null && transistor.ConditionalSourceA != null) ? transistor.ConditionalSourceA.Position : EmptySlot;
@@ -64,10 +64,10 @@ namespace SimpleTransistors
             }
         }
 
-        public override void read(PooledBinaryReader _br, TileEntity.StreamModeRead _eStreamMode)
+        public override void read(PooledBinaryReader _br, StreamModeRead _eStreamMode)
         {
             base.read(_br, _eStreamMode);
-            if (_eStreamMode == TileEntity.StreamModeRead.FromServer)
+            if (_eStreamMode == StreamModeRead.FromServer)
             {
                 this.cachedConditionalSourceAPos = StreamUtils.ReadVector3i(_br);
                 this.cachedConditionalSourceBPos = StreamUtils.ReadVector3i(_br);

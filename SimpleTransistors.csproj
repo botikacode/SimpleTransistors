@@ -58,14 +58,12 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Blocks\BlockTransistorAnd.cs" />
     <Compile Include="Blocks\BlockTransistorBase.cs" />
     <Compile Include="Blocks\BlockTransistorNand.cs" />
     <Compile Include="Blocks\BlockTransistorNor.cs" />
     <Compile Include="Blocks\BlockTransistorOr.cs" />
     <Compile Include="Blocks\BlockTransistorXor.cs" />
-	<Compile Include="Blocks\BlockTransistorAnd.cs" />
-	<Compile Include="Blocks\BlockTransistorNand.cs" />
+    <Compile Include="Blocks\BlockTransistorAnd.cs" />
     <Compile Include="ModEntry.cs" />
     <Compile Include="Patches\PowerManagerPatches.cs" />
     <Compile Include="Patches\TileEntityPatches.cs" />
@@ -77,8 +75,8 @@
     <Compile Include="PowerItems\TransistorNor.cs" />
     <Compile Include="PowerItems\TransistorOr.cs" />
     <Compile Include="PowerItems\TransistorXor.cs" />
-	<Compile Include="PowerItems\TransistorAnd.cs" />
-	<Compile Include="PowerItems\TransistorNand.cs" />
+    <Compile Include="PowerItems\TransistorAnd.cs" />
+    <Compile Include="PowerItems\TransistorNand.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Storage\TransistorLinkStorage.cs" />
     <Compile Include="TileEntities\TileEntityTransistorAnd.cs" />
@@ -87,8 +85,8 @@
     <Compile Include="TileEntities\TileEntityTransistorNor.cs" />
     <Compile Include="TileEntities\TileEntityTransistorOr.cs" />
     <Compile Include="TileEntities\TileEntityTransistorXor.cs" />
-	<Compile Include="TileEntities\TileEntityTransistorAnd.cs" />
-	<Compile Include="TileEntities\TileEntityTransistorNand.cs" />
+    <Compile Include="TileEntities\TileEntityTransistorAnd.cs" />
+    <Compile Include="TileEntities\TileEntityTransistorNand.cs" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
