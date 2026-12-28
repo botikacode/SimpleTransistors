@@ -16,6 +16,7 @@ namespace SimpleTransistors
                 { "transistorXor", () => new TransistorXor() },
                 { "transistorAnd", () => new TransistorAnd() },
                 { "transistorNand", () => new TransistorNand() },
+                { "transistorMemory", () => new TransistorMemory() },
             };
 
         private static Dictionary<int, System.Func<TransistorBase>> factoryByBlockId;

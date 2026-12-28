@@ -59,6 +59,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Blocks\BlockTransistorBase.cs" />
+    <Compile Include="Blocks\BlockTransistorMemory.cs" />
     <Compile Include="Blocks\BlockTransistorNand.cs" />
     <Compile Include="Blocks\BlockTransistorNor.cs" />
     <Compile Include="Blocks\BlockTransistorOr.cs" />
@@ -70,6 +71,7 @@
     <Compile Include="Patches\WireToolPatches.cs" />
     <Compile Include="Patches\WireVisualPatches.cs" />
     <Compile Include="PowerItems\TransistorBase.cs" />
+    <Compile Include="PowerItems\TransistorMemory.cs" />
     <Compile Include="PowerItems\TransistorNand.cs" />
     <Compile Include="PowerItems\TransistorNor.cs" />
     <Compile Include="PowerItems\TransistorOr.cs" />
@@ -78,6 +80,7 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Storage\TransistorLinkStorage.cs" />
     <Compile Include="TileEntities\TileEntityTransistorBase.cs" />
+    <Compile Include="TileEntities\TileEntityTransistorMemory.cs" />
     <Compile Include="TileEntities\TileEntityTransistorNor.cs" />
     <Compile Include="TileEntities\TileEntityTransistorOr.cs" />
     <Compile Include="TileEntities\TileEntityTransistorXor.cs" />

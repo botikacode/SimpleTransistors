@@ -17,6 +17,7 @@ namespace SimpleTransistors
             { typeof(BlockTransistorXor), chunk => new TileEntityTransistorXor(chunk) },
             { typeof(BlockTransistorAnd), chunk => new TileEntityTransistorAnd(chunk) },
             { typeof(BlockTransistorNand), chunk => new TileEntityTransistorNand(chunk) },
+            { typeof(BlockTransistorMemory), chunk => new TileEntityTransistorMemory(chunk) },
         };
 
         static void Postfix(ref TileEntity __result, PooledBinaryReader _br, StreamModeRead _eStreamMode, TileEntityType _type, Chunk _chunk)
