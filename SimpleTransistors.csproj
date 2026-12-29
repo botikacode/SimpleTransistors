@@ -86,6 +86,7 @@
     <Compile Include="TileEntities\TileEntityTransistorXor.cs" />
     <Compile Include="TileEntities\TileEntityTransistorAnd.cs" />
     <Compile Include="TileEntities\TileEntityTransistorNand.cs" />
+    <Compile Include="Visuals\TransistorLed.cs" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

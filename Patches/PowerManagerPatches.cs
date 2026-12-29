@@ -92,4 +92,15 @@ namespace SimpleTransistors
             TransistorLinkStorage.Load();
         }
     }
+
+    [HarmonyPatch(typeof(TileEntityPoweredTrigger), "Activate", new System.Type[] { typeof(bool), typeof(bool) })]
+    public class TileEntityPoweredTrigger_Activate_Patch
+    {
+        static void Postfix(TileEntityPoweredTrigger __instance, object[] __args)
+        {
+            TileEntityTransistorBase te = __instance as TileEntityTransistorBase;
+            if (te == null) return;
+            te.RefreshLed((bool)__args[0], (bool)__args[1]);
+        }
+    }
 }

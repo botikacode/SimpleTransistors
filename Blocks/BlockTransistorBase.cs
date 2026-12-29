@@ -1,7 +1,12 @@
-﻿namespace SimpleTransistors
+﻿using UnityEngine;
+
+namespace SimpleTransistors
 {
     public abstract class BlockTransistorBase : BlockPowered
     {
+        public virtual Color LedOnColor { get { return new Color(0f, 0.85f, 0.75f); } }  // turquoise
+        public virtual Color LedOffColor { get { return new Color(1f, 0.55f, 0f); } }    // amber
+
         private const string CmdTake = "take";
         private const int RemoveConditionFlag = 8;
 
@@ -120,5 +125,12 @@
             new BlockActivationCommand(CmdRemoveCondition, "x", true, false, null),
             new BlockActivationCommand(CmdTake, "hand", false, false, null)
         };
+
+        public override void OnBlockEntityTransformAfterActivated(WorldBase _world, Vector3i _blockPos, BlockValue _blockValue, BlockEntityData _ebcd)
+        {
+            base.OnBlockEntityTransformAfterActivated(_world, _blockPos, _blockValue, _ebcd);
+            TileEntityTransistorBase te = _world.GetTileEntity(_blockPos) as TileEntityTransistorBase;
+            if (te != null) te.RefreshLed();
+        }
     }
 }

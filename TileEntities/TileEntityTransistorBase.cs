@@ -81,5 +81,17 @@ namespace SimpleTransistors
             this.cachedConditionalSourceAPos = posA;
             this.cachedConditionalSourceBPos = posB;
         }
+
+        public void RefreshLed()
+        {
+            this.RefreshLed(this.IsPowered, this.IsTriggered);
+        }
+
+        public void RefreshLed(bool powered, bool on)
+        {
+            BlockTransistorBase blk = this.block as BlockTransistorBase;
+            if (blk == null) return;
+            TransistorLed.Apply(this.ToWorldPos(), powered, on, blk.LedOnColor, blk.LedOffColor);
+        }
     }
 }
